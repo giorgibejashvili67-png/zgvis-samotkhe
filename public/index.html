@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ზღვის სამოთხე</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">ზღვის <span>სამოთხე</span></a>
+      <div id="nav-links" class="nav-links">
+        <a href="index.html" data-i18n="nav.home">მთავარი</a>
+        <a href="menu.html" data-i18n="nav.menu">მენიუ</a>
+        <a href="about.html" data-i18n="nav.about">ჩვენს შესახებ</a>
+        <a href="contact.html" data-i18n="nav.contact">კონტაქტი</a>
+        <a href="#reservation" class="nav-reserve" data-i18n="nav.reserve">ჯავშანი</a>
+      </div>
+
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ka">ქარ</button>
+        <button class="lang-btn" data-lang="en">ENG</button>
+        <button class="lang-btn" data-lang="ru">РУС</button>
+      </div>
+      <button id="burger" class="burger" type="button" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag" data-i18n="hero.tag"></p>
+      <h1 class="hero-title" data-i18n="hero.title"></h1>
+      <p class="hero-subtitle" data-i18n="hero.subtitle"></p>
+      <div class="hero-btns">
+        <a href="#reservation" class="btn-primary" data-i18n="hero.btn_reserve" aria-label="ჯავშანი">ჯავშანი</a>
+        <a href="menu.html" class="btn-outline" data-i18n="hero.btn_menu">მენიუ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRIP -->
+  <div class="info-strip">
+    <div class="strip-item">
+      <i>🕐</i><span data-i18n="strip.hours"></span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <i>📍</i><span data-i18n="strip.location"></span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <i>🏆</i><span data-i18n="strip.award"></span>
+    </div>
+    <div class="strip-divider"></div>
+    <div class="strip-item">
+      <i>📞</i><span data-i18n="strip.phone"></span>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about-section">
+    <div class="about-image">
+      <div class="about-badge">
+        <span class="badge-year">2009</span>
+        <span class="badge-label">Est.</span>
+      </div>
+    </div>
+    <div class="about-text">
+      <p class="section-label" data-i18n="about.label"></p>
+      <h2 class="section-title" data-i18n="about.title"></h2>
+      <p class="section-body" data-i18n="about.text"></p>
+      <a href="about.html" class="link-gold" data-i18n="about.link">გაიგე მეტი</a>
+    </div>
+  </section>
+
+  <!-- MENU PREVIEW -->
+  <section class="menu-section">
+    <p class="section-label" data-i18n="menu.label"></p>
+    <h2 class="section-title" data-i18n="menu.title"></h2>
+    <p class="menu-subtitle" data-i18n="menu.subtitle"></p>
+    <div class="menu-tabs">
+      <button type="button" class="tab-btn active" data-category="main" data-i18n="menu.tabs.main">Main</button>
+      <button type="button" class="tab-btn" data-category="starter" data-i18n="menu.tabs.starter">Starter</button>
+      <button type="button" class="tab-btn" data-category="wine" data-i18n="menu.tabs.wine">Wine</button>
+      <button type="button" class="tab-btn" data-category="dessert" data-i18n="menu.tabs.dessert">Dessert</button>
+    </div>
+    <div id="menu-grid" class="menu-grid"></div>
+    <a href="menu.html" class="btn-primary" data-i18n="menu.view_all">გაიგე მეტი</a>
+  </section>
+
+  <!-- RESERVATION -->
+  <section class="reservation-section" id="reservation">
+    <div class="reservation-text">
+      <p class="section-label" data-i18n="reservation.label"></p>
+      <h2 class="section-title" data-i18n="reservation.title"></h2>
+      <p class="section-body" data-i18n="reservation.text"></p>
+    </div>
+    <form id="reservation-form" class="reservation-form">
+      <div class="form-row">
+        <input type="text" id="res-name" placeholder="სახელი" title="სახელი" aria-label="სახელი" data-i18n-placeholder="reservation.name" required>
+        <input type="text" id="res-surname" placeholder="გვარი" title="გვარი" aria-label="გვარი" data-i18n-placeholder="reservation.surname">
+      </div>
+      <div class="form-row">
+        <input type="date" id="res-date" title="თარიღი" aria-label="თარიღი" required>
+        <input type="time" id="res-time" title="დრო" aria-label="დრო" required>
+      </div>
+      <div class="form-row">
+        <input type="number" id="res-guests" min="1" max="20" placeholder="სტუმრები" title="სტუმრები" aria-label="სტუმრები" data-i18n-placeholder="reservation.guests" required>
+        <input type="tel" id="res-phone" placeholder="ტელეფონი" title="ტელეფონი" aria-label="ტელეფონი" data-i18n-placeholder="reservation.phone" required>
+      </div>
+      <input type="text" id="res-comment" placeholder="კომენტარი" title="კომენტარი" aria-label="კომენტარი" data-i18n-placeholder="reservation.comment">
+      <button type="submit" class="form-submit" data-i18n="reservation.btn" aria-label="ჯავშანი">ჯავშანი</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">ზღვის <span>სამოთხე</span></div>
+    <p class="footer-address" data-i18n="footer.address"></p>
+    <div class="footer-socials">
+      <a href="#">FB</a>
+      <a href="#">IG</a>
+      <a href="#">TW</a>
+    </div>
+    <p class="footer-rights">© 2025 ზღვის სამოთხე — <span data-i18n="footer.rights"></span></p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

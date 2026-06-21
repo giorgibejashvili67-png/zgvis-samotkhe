@@ -1,0 +1,133 @@
+/* ============================================
+   STORY SECTION
+   ============================================ */
+.story-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 500px;
+}
+
+.story-text {
+  padding: 80px 64px;
+  background: var(--cream);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.story-image {
+  background: var(--dark-2);
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  min-height: 400px;
+}
+
+.story-image::before {
+  content: 'სამოთხე';
+  font-family: var(--font-serif);
+  font-size: 100px;
+  color: rgba(201, 169, 110, 0.07);
+  font-weight: 600;
+  position: absolute;
+  text-align: center;
+}
+
+.story-badge {
+  position: absolute;
+  bottom: 24px;
+  left: 24px;
+  background: var(--gold);
+  color: var(--dark);
+  padding: 14px 18px;
+  text-align: center;
+}
+
+.badge-year {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.badge-label {
+  font-size: 9px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* ============================================
+   VALUES SECTION
+   ============================================ */
+.values-section {
+  padding: 80px 48px;
+  background: var(--cream-2);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  max-width: 1000px;
+  margin: 0 auto;
+  border: 0.5px solid var(--border);
+}
+
+.value-item {
+  padding: 48px 40px;
+  border-right: 0.5px solid var(--border);
+  text-align: center;
+}
+
+.value-item:last-child { border-right: none; }
+
+.value-icon {
+  font-size: 20px;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.value-title {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.value-text {
+  font-size: 13px;
+  line-height: 1.8;
+  color: var(--text-muted);
+  font-weight: 300;
+}
+
+/* ============================================
+   CTA SECTION
+   ============================================ */
+.cta-section {
+  padding: 80px 48px 120px;
+  background: var(--dark);
+  text-align: center;
+}
+
+.cta-section .section-label { color: var(--gold); }
+.cta-section .section-title { color: var(--cream); margin-bottom: 32px; }
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 900px) {
+  .story-section { grid-template-columns: 1fr; }
+  .story-text { padding: 48px 24px; }
+  .story-image { min-height: 280px; }
+  .values-section { padding: 48px 24px; }
+  .values-grid { grid-template-columns: 1fr; }
+  .value-item { border-right: none; border-bottom: 0.5px solid var(--border); }
+  .value-item:last-child { border-bottom: none; }
+  .cta-section { padding: 60px 24px 120px; }
+}

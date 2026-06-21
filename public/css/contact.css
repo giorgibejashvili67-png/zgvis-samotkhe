@@ -1,0 +1,114 @@
+/* ============================================
+   CONTACT SECTION
+   ============================================ */
+.contact-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  background: var(--cream);
+}
+
+.contact-info {
+  padding: 80px 64px;
+  background: var(--cream);
+  border-right: 0.5px solid var(--border);
+}
+
+.contact-items {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin: 32px 0;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.contact-icon {
+  font-size: 20px;
+  margin-top: 2px;
+}
+
+.contact-item-label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.contact-item-value {
+  font-size: 14px;
+  color: var(--text-muted);
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.contact-socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.social-btn {
+  padding: 9px 20px;
+  border: 0.5px solid var(--border);
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-decoration: none;
+  font-weight: 400;
+  transition: all 0.3s;
+}
+
+.social-btn:hover {
+  background: var(--gold);
+  color: var(--dark);
+  border-color: var(--gold);
+}
+
+/* ============================================
+   CONTACT FORM
+   ============================================ */
+.contact-form-wrap {
+  padding: 80px 64px;
+  background: var(--dark-2);
+}
+
+.contact-form-wrap .section-label { color: var(--gold); }
+.contact-form-wrap .section-title { color: var(--cream); margin-bottom: 32px; }
+
+/* ============================================
+   MAP
+   ============================================ */
+.map-section {
+  width: 100%;
+  line-height: 0;
+  border-top: 0.5px solid var(--border);
+}
+
+.map-section iframe {
+  display: block;
+  width: 100%;
+  height: 400px;
+  filter: grayscale(30%) contrast(1.1);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 900px) {
+  .contact-section { grid-template-columns: 1fr; }
+  .contact-info {
+    padding: 48px 24px;
+    border-right: none;
+    border-bottom: 0.5px solid var(--border);
+  }
+  .contact-form-wrap { padding: 48px 24px; }
+  .map-section iframe { height: 280px; }
+}

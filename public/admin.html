@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ადმინ პანელი — ზღვის სამოთხე</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    /* moved inline style from #dashboard element to here to avoid inline styles */
+    .dashboard { display: none; }
+  </style>
+</head>
+<body>
+
+  <!-- LOGIN SCREEN -->
+  <div id="login-screen" class="login-screen">
+    <div class="login-box">
+      <h1 class="login-title">ზღვის <span>სამოთხე</span></h1>
+      <p class="login-sub">ადმინ პანელი</p>
+      <input type="password" id="admin-password" placeholder="პაროლი">
+      <button id="login-btn" class="login-btn">შესვლა</button>
+      <p id="login-error" class="login-error"></p>
+    </div>
+  </div>
+
+  <!-- DASHBOARD -->
+  <div id="dashboard" class="dashboard">
+    <header class="admin-header">
+      <h1>ზღვის <span>სამოთხე</span> — ჯავშნები</h1>
+      <button id="logout-btn" class="logout-btn">გამოსვლა</button>
+    </header>
+
+    <main class="admin-main">
+      <div class="admin-stats">
+        <div class="stat-card">
+          <span class="stat-number" id="total-count">0</span>
+          <span class="stat-label">სულ ჯავშანი</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-number" id="today-count">0</span>
+          <span class="stat-label">დღეს</span>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="reservations-table">
+          <thead>
+            <tr>
+              <th>სახელი</th>
+              <th>ტელეფონი</th>
+              <th>თარიღი</th>
+              <th>საათი</th>
+              <th>სტუმრები</th>
+              <th>კომენტარი</th>
+            </tr>
+          </thead>
+          <tbody id="reservations-body">
+            <tr><td colspan="6" class="empty-row">ჯავშნები არ მოიძებნა</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/admin.js"></script>
+</body>
+</html>

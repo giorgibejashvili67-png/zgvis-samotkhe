@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>მენიუ — ზღვის სამოთხე</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/menu.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">ზღვის <span>სამოთხე</span></a>
+      <div id="nav-links" class="nav-links">
+        <a href="index.html" data-i18n="nav.home">მთავარი</a>
+        <a href="menu.html" data-i18n="nav.menu">მენიუ</a>
+        <a href="about.html" data-i18n="nav.about">ჩვენ შესახებ</a>
+        <a href="contact.html" data-i18n="nav.contact">კონტაქტი</a>
+        <a href="index.html#reservation" class="nav-reserve" data-i18n="nav.reserve">Rezervacia</a>
+      </div>
+
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ka">ქარ</button>
+        <button class="lang-btn" data-lang="en">ENG</button>
+        <button class="lang-btn" data-lang="ru">РУС</button>
+      </div>
+      <button id="burger" class="burger" type="button" title="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="section-label" data-i18n="menu.label"></p>
+      <h1 class="page-hero-title" data-i18n="menu.title"></h1>
+      <p class="page-hero-sub" data-i18n="menu.subtitle"></p>
+    </div>
+  </section>
+
+  <!-- MENU FULL -->
+  <section class="menu-full">
+    <div class="menu-tabs">
+      <button type="button" class="tab-btn active" data-category="main" data-i18n="menu.tabs.main">ძირითადი</button>
+      <button type="button" class="tab-btn" data-category="starter" data-i18n="menu.tabs.starter">სტარტერი</button>
+      <button type="button" class="tab-btn" data-category="wine" data-i18n="menu.tabs.wine">ღვინო</button>
+      <button type="button" class="tab-btn" data-category="dessert" data-i18n="menu.tabs.dessert">დესერტი</button>
+    </div>
+    <div id="menu-grid" class="menu-grid-full"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">ზღვის <span>სამოთხე</span></div>
+    <p class="footer-address" data-i18n="footer.address"></p>
+    <div class="footer-socials">
+      <a href="#">FB</a>
+      <a href="#">IG</a>
+      <a href="#">TW</a>
+    </div>
+    <p class="footer-rights">© 2025 ზღვის სამოთხე — <span data-i18n="footer.rights"></span></p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

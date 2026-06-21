@@ -1,0 +1,80 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "about": "About Us",
+    "contact": "Contact",
+    "reserve": "Reserve"
+  },
+  "hero": {
+    "tag": "Georgian Cuisine · Tbilisi",
+    "title": "Zgvis Samotkhe",
+    "subtitle": "Where tradition meets art",
+    "btn_reserve": "Reserve a Table",
+    "btn_menu": "View Menu"
+  },
+  "strip": {
+    "hours": "12:00 – 24:00",
+    "location": "Old Tbilisi",
+    "award": "Best Restaurant 2024",
+    "phone": "+995 32 222 0000"
+  },
+
+  "about": {
+    "label": "Our Story",
+    "title": "The Art of Georgian Cuisine",
+    "text": "Zgvis Samotkhe is not just a dinner. It is tradition, spirit and the embodiment of hospitality. We offer authentic Georgian dishes where recipes passed down from generation to generation are combined with modern culinary art.",
+    "text2": "Our head chef Giorgi Chikhovani has been exploring and reimagining Georgian cuisine for over 20 years. Every dish is a work of art created with love.",
+    "link": "Learn More",
+    "val1_title": "Quality",
+    "val1_text": "Only local, seasonal products — directly from farmers.",
+    "val2_title": "Tradition",
+    "val2_text": "Recipes refined over centuries, preserved and respected.",
+    "val3_title": "Hospitality",
+    "val3_text": "The spirit of the Georgian table — love, warmth and an unforgettable experience."
+  },
+
+  "menu": {
+    "label": "Culinary",
+    "title": "Our Menu",
+    "subtitle": "Made with seasonal ingredients, Georgian in spirit",
+    "tabs": {
+      "main": "Main Dishes",
+      "starter": "Starters",
+      "wine": "Wine",
+      "dessert": "Dessert"
+    },
+    "view_all": "View Full Menu"
+  },
+  "reservation": {
+    "label": "Reservation",
+    "title": "Plan a Perfect Evening",
+    "text": "Our team is ready to create a special experience for you.",
+    "name": "First Name",
+    "surname": "Last Name",
+    "date": "Date",
+    "time": "Time",
+    "guests": "Number of Guests",
+    "phone": "Phone",
+    "comment": "Comment (optional)",
+    "btn": "Reserve a Table",
+    "success": "Reservation sent successfully!",
+    "error": "Error, please try again"
+  },
+  "footer": {
+    "address": "Old Tbilisi, Leghvtakhevi 14",
+    "rights": "All rights reserved"
+  },
+
+"contact": {
+    "label": "Contact",
+    "title": "Come Visit Us",
+    "info_label": "Information",
+    "info_title": "Get In Touch",
+    "address_label": "Address",
+    "hours_label": "Working Hours",
+    "phone_label": "Phone",
+    "email_label": "Email"
+  }
+
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ჩვენს შესახებ — ზღვის სამოთხე</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">ზღვის <span>სამოთხე</span></a>
+      <div id="nav-links" class="nav-links">
+        <a href="index.html" data-i18n="nav.home">მთავარი</a>
+        <a href="menu.html" data-i18n="nav.menu">მენიუ</a>
+        <a href="about.html" data-i18n="nav.about">ჩვენს შესახებ</a>
+        <a href="contact.html" data-i18n="nav.contact">კონტაქტი</a>
+        <a href="index.html#reservation" class="nav-reserve" data-i18n="nav.reserve">ჯავშანის</a>
+      </div>
+      <div class="lang-switcher">
+        <button class="lang-btn active" data-lang="ka">ქარ</button>
+        <button class="lang-btn" data-lang="en">ENG</button>
+        <button class="lang-btn" data-lang="ru">РУС</button>
+      </div>
+      <button id="burger" class="burger" type="button" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="section-label" data-i18n="about.label"></p>
+      <h1 class="page-hero-title" data-i18n="about.title"></h1>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="story-section">
+    <div class="story-text">
+      <p class="section-label" data-i18n="about.label"></p>
+      <h2 class="section-title" data-i18n="about.title"></h2>
+      <p class="section-body" data-i18n="about.text"></p>
+      <p class="section-body" data-i18n="about.text2"></p>
+    </div>
+    <div class="story-image">
+      <div class="story-badge">
+        <span class="badge-year">2009</span>
+        <span class="badge-label">Est.</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="values-section">
+    <div class="values-grid">
+      <div class="value-item">
+        <div class="value-icon">✦</div>
+        <h3 class="value-title" data-i18n="about.val1_title"></h3>
+        <p class="value-text" data-i18n="about.val1_text"></p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">✦</div>
+        <h3 class="value-title" data-i18n="about.val2_title"></h3>
+        <p class="value-text" data-i18n="about.val2_text"></p>
+      </div>
+      <div class="value-item">
+        <div class="value-icon">✦</div>
+        <h3 class="value-title" data-i18n="about.val3_title"></h3>
+        <p class="value-text" data-i18n="about.val3_text"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <p class="section-label" data-i18n="reservation.label"></p>
+    <h2 class="section-title" data-i18n="reservation.title"></h2>
+    <a href="index.html#reservation" class="btn-primary" data-i18n="reservation.btn">დაჯავშნა</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-logo">ზღვის <span>სამოთხე</span></div>
+    <p class="footer-address" data-i18n="footer.address"></p>
+    <div class="footer-socials">
+      <a href="#">FB</a>
+      <a href="#">IG</a>
+      <a href="#">TW</a>
+    </div>
+    <p class="footer-rights">© 2025 ზღვის სამოთხე — <span data-i18n="footer.rights"></span></p>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
